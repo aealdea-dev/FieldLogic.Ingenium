@@ -7,23 +7,13 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="31f38644-a3d3-4931-b579-e74b900945c3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.FieldLogic.Ingenium/.idea/indexLayout.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.FieldLogic.Ingenium/.idea/projectSettingsUpdater.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.FieldLogic.Ingenium/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/FieldLogic.Ingenium.sln" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ingenium.Api/Controllers/NodesController.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ingenium.Api/Helpers/VectorJsonConverter.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ingenium.Core/Interfaces/INodeRepository.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ingenium.Core/Models/IntelligenceNode.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ingenium.Core/Models/Sources.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ingenium.Core/Models/Tags.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ingenium.Infrastructure/Data/IngeniumDbContext.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ingenium.Infrastructure/Data/IngeniumDbContextFactory.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ingenium.Infrastructure/Repositories/NodeRepository.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.FieldLogic.Ingenium/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.FieldLogic.Ingenium/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,6 +23,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "FieldLogic-sys"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/FieldLogic-sys/FieldLogic.Ingenium.git",
+    "accountId": "12f85964-544d-4e6d-8cad-a312134ae0a3"
+  }
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Ingenium.Api/Helpers/VectorJsonConverter.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Ingenium.Core/Interfaces/INodeRepository.cs" root0="FORCE_HIGHLIGHTING" />
@@ -114,8 +116,17 @@
       <option name="presentableId" value="Default" />
       <updated>1777133631852</updated>
       <workItem from="1777133633657" duration="7178000" />
-      <workItem from="1777143992200" duration="10410000" />
+      <workItem from="1777143992200" duration="11103000" />
     </task>
+    <task id="LOCAL-00001" summary="feat: initialize Ingenium engine with pgvector and jsonb support&#10;&#10;- Implement IntelligenceNode entity with 1536-dimensional vector support&#10;- Configure NpgsqlDataSource with EnableDynamicJson and UseVector mappings&#10;- Add custom VectorJsonConverter for System.Text.Json request handling&#10;- Set up repository pattern for vector-based CRUD operations&#10;- Resolve Npgsql/EF Core type-mapping and serialization hurdles&#10;- Add comprehensive README documenting infrastructure and troubleshooting">
+      <option name="closed" value="true" />
+      <created>1777229783895</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1777229783895</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -125,6 +136,8 @@
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="feat: initialize Ingenium engine with pgvector and jsonb support&#10;&#10;- Implement IntelligenceNode entity with 1536-dimensional vector support&#10;- Configure NpgsqlDataSource with EnableDynamicJson and UseVector mappings&#10;- Add custom VectorJsonConverter for System.Text.Json request handling&#10;- Set up repository pattern for vector-based CRUD operations&#10;- Resolve Npgsql/EF Core type-mapping and serialization hurdles&#10;- Add comprehensive README documenting infrastructure and troubleshooting" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: initialize Ingenium engine with pgvector and jsonb support&#10;&#10;- Implement IntelligenceNode entity with 1536-dimensional vector support&#10;- Configure NpgsqlDataSource with EnableDynamicJson and UseVector mappings&#10;- Add custom VectorJsonConverter for System.Text.Json request handling&#10;- Set up repository pattern for vector-based CRUD operations&#10;- Resolve Npgsql/EF Core type-mapping and serialization hurdles&#10;- Add comprehensive README documenting infrastructure and troubleshooting" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
